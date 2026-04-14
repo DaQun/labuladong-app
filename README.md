@@ -5,6 +5,12 @@ AlgoLearn 是一款专为算法学习设计的混合式 (Hybrid) Android 应用�
 ## 项目简介
 
 该项目采用了 Hybrid 开发模式，底层基于 Android 系统，核心内容由 Web 容器（WebView）承载，能够快速迭代并复用 [labuladong 的算法笔记](https://labuladong.online/) 优质资源。
+安装包大小**不到2M**
+
+| 原手机浏览器效果            | app效果                   |
+|---------------------|-------------------------|
+| ![img.png](img.png) | ![img_1.png](img_1.png) |
+
 
 ## 功能特性
 
